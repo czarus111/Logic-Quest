@@ -1,0 +1,435 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#121212">
+
+
+    <com.example.myapplication.GameView
+        android:id="@+id/gameView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+    <Button
+        android:id="@+id/btnPause"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:layout_gravity="top|end"
+        android:layout_margin="12dp"
+        android:alpha="0.55"
+        android:backgroundTint="#000000"
+        android:padding="0dp"
+        android:text="||"
+        android:textColor="#FFFFFF"
+        android:textSize="14sp" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom"
+        android:gravity="bottom"
+        android:orientation="horizontal"
+        android:padding="10dp">
+
+        <GridLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:alpha="0.55"
+            android:columnCount="3"
+            android:rowCount="3">
+
+            <Space android:layout_width="46dp" android:layout_height="46dp" />
+
+            <Button
+                android:id="@+id/btnUp"
+                android:layout_width="46dp"
+                android:layout_height="46dp"
+                android:padding="0dp"
+                android:text="▲"
+                android:textSize="15sp" />
+
+            <Space android:layout_width="46dp" android:layout_height="46dp" />
+
+            <Button
+                android:id="@+id/btnLeft"
+                android:layout_width="46dp"
+                android:layout_height="46dp"
+                android:padding="0dp"
+                android:text="◄"
+                android:textSize="15sp" />
+
+            <Space android:layout_width="46dp" android:layout_height="46dp" />
+
+            <Button
+                android:id="@+id/btnRight"
+                android:layout_width="46dp"
+                android:layout_height="46dp"
+                android:padding="0dp"
+                android:text="►"
+                android:textSize="15sp" />
+
+            <Space android:layout_width="46dp" android:layout_height="46dp" />
+
+            <Button
+                android:id="@+id/btnDown"
+                android:layout_width="46dp"
+                android:layout_height="46dp"
+                android:padding="0dp"
+                android:text="▼"
+                android:textSize="15sp" />
+
+            <Space android:layout_width="46dp" android:layout_height="46dp" />
+        </GridLayout>
+
+        <LinearLayout
+            android:id="@+id/partyContainer"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="8dp"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:orientation="horizontal">
+
+            <LinearLayout
+                android:id="@+id/partySlot1"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_margin="2dp"
+                android:layout_weight="1"
+                android:background="#AA222222"
+                android:gravity="center"
+                android:orientation="vertical"
+                android:padding="4dp">
+
+                <TextView
+                    android:id="@+id/tvP1Lvl"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="LVL 1"
+                    android:textColor="#FFD54F"
+                    android:textSize="10sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/tvP1Name"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:ellipsize="end"
+                    android:maxLines="1"
+                    android:text="hero"
+                    android:textColor="#FFFFFF"
+                    android:textSize="11sp" />
+
+                <TextView
+                    android:id="@+id/tvP1Hp"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="HP: 100/100"
+                    android:textColor="#66BB6A"
+                    android:textSize="10sp" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/partySlot2"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_margin="2dp"
+                android:layout_weight="1"
+                android:background="#AA222222"
+                android:gravity="center"
+                android:orientation="vertical"
+                android:padding="4dp"
+                android:visibility="gone">
+
+                <TextView
+                    android:id="@+id/tvP2Lvl"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="LVL 1"
+                    android:textColor="#FFD54F"
+                    android:textSize="10sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/tvP2Name"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:ellipsize="end"
+                    android:maxLines="1"
+                    android:text="NPC 1"
+                    android:textColor="#FFFFFF"
+                    android:textSize="11sp" />
+
+                <TextView
+                    android:id="@+id/tvP2Hp"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="HP: 80/80"
+                    android:textColor="#66BB6A"
+                    android:textSize="10sp" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/partySlot3"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_margin="2dp"
+                android:layout_weight="1"
+                android:background="#AA222222"
+                android:gravity="center"
+                android:orientation="vertical"
+                android:padding="4dp"
+                android:visibility="gone">
+
+                <TextView
+                    android:id="@+id/tvP3Lvl"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="LVL 1"
+                    android:textColor="#FFD54F"
+                    android:textSize="10sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/tvP3Name"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:ellipsize="end"
+                    android:maxLines="1"
+                    android:text="NPC 2"
+                    android:textColor="#FFFFFF"
+                    android:textSize="11sp" />
+
+                <TextView
+                    android:id="@+id/tvP3Hp"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="HP: 90/90"
+                    android:textColor="#66BB6A"
+                    android:textSize="10sp" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/partySlot4"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_margin="2dp"
+                android:layout_weight="1"
+                android:background="#AA222222"
+                android:gravity="center"
+                android:visibility="gone"
+                android:orientation="vertical"
+                android:padding="4dp">
+
+                <TextView
+                    android:id="@+id/tvP4Lvl"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="LVL 1"
+                    android:textColor="#FFD54F"
+                    android:textSize="10sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/tvP4Name"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:ellipsize="end"
+                    android:maxLines="1"
+                    android:text="hero"
+                    android:textColor="#FFFFFF"
+                    android:textSize="11sp" />
+
+                <TextView
+                    android:id="@+id/tvP4Hp"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="HP: 100/100"
+                    android:textColor="#66BB6A"
+                    android:textSize="10sp" />
+            </LinearLayout>
+
+        </LinearLayout>
+
+
+        <Button
+            android:id="@+id/btnInteract"
+            android:layout_width="46dp"
+            android:layout_height="46dp"
+            android:alpha="0.65"
+            android:padding="4dp"
+            android:text=""
+            android:textSize="11sp"
+            android:visibility="invisible" />
+
+    </LinearLayout>
+
+    <ImageView
+        android:id="@+id/ivPuzzleImage"
+        android:layout_width="match_parent"
+        android:layout_height="260dp"
+        android:layout_gravity="top|center_horizontal"
+        android:layout_marginTop="24dp"
+        android:background="#FFFFFF"
+        android:padding="8dp"
+        android:scaleType="fitCenter"
+        android:visibility="gone" />
+
+    <LinearLayout
+        android:id="@+id/dialogueContainer"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom"
+        android:layout_margin="12dp"
+        android:orientation="vertical"
+        android:visibility="gone">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:id="@+id/combatMenu"
+            android:visibility="gone"
+            >
+            <Button
+                android:id="@+id/btnAttack"
+                android:layout_width="wrap_content"
+                android:layout_height="46dp"
+                android:layout_weight="1"
+                android:alpha="0.65"
+                android:padding="4dp"
+                android:text="WALCZ"
+                android:textSize="11sp"
+                android:visibility="visible"
+                />
+            <Button
+                android:id="@+id/btnRun"
+                android:layout_width="wrap_content"
+                android:layout_height="46dp"
+                android:layout_weight="1"
+                android:alpha="0.65"
+                android:padding="4dp"
+                android:text="UCIEKAJ"
+                android:textSize="11sp"
+                android:visibility="visible"/>
+            <Button
+                android:id="@+id/btnItem"
+                android:layout_width="wrap_content"
+                android:layout_height="46dp"
+                android:layout_weight="1"
+                android:alpha="0.65"
+                android:padding="4dp"
+                android:text="ITEM"
+                android:textSize="11sp"
+                android:visibility="visible"/>
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:id="@+id/battleInput"
+            android:visibility="gone"
+            >
+            <Button
+            android:id="@+id/btnAns1"
+                android:layout_width="wrap_content"
+                android:layout_height="46dp"
+                android:layout_weight="1"
+            android:alpha="0.65"
+            android:padding="4dp"
+            android:text="0"
+            android:textSize="11sp"
+            android:visibility="visible"/>
+            <Button
+                android:id="@+id/btnAns2"
+                android:layout_width="wrap_content"
+                android:layout_height="46dp"
+                android:layout_weight="1"
+                android:alpha="0.65"
+                android:padding="4dp"
+                android:text="1"
+                android:textSize="11sp"
+                android:visibility="visible"/>
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/dragGateInput"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:visibility="gone">
+            <Button android:id="@+id/btnGate0" android:layout_width="0dp" android:layout_height="46dp" android:layout_weight="1" android:textSize="11sp" />
+            <Button android:id="@+id/btnGate1" android:layout_width="0dp" android:layout_height="46dp" android:layout_weight="1" android:textSize="11sp" />
+            <Button android:id="@+id/btnGate2" android:layout_width="0dp" android:layout_height="46dp" android:layout_weight="1" android:textSize="11sp" />
+            <Button android:id="@+id/btnGate3" android:layout_width="0dp" android:layout_height="46dp" android:layout_weight="1" android:textSize="11sp" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/tvDialogueName"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="14dp"
+            android:background="@drawable/nameplate"
+            android:elevation="2dp"
+            android:paddingHorizontal="14dp"
+            android:paddingVertical="4dp"
+            android:text="Imię NPC"
+            android:textColor="#FFD54F"
+            android:textSize="13sp"
+            android:textStyle="bold" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="130dp"
+            android:background="@drawable/dialogue_box"
+            android:orientation="vertical"
+            android:padding="14dp"
+            android:paddingTop="20dp">
+
+            <TextView
+                android:id="@+id/tvDialogueText"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1"
+                android:shadowColor="#000000"
+                android:shadowDx="1"
+                android:shadowDy="1"
+                android:shadowRadius="2"
+                android:text="to jest testowy test czyvte litery nie sa zbyt male??"
+                android:textColor="#FFFFFF"
+                android:textSize="16sp" />
+            <LinearLayout
+                android:id="@+id/tvChest"
+                android:orientation="horizontal"
+                android:visibility="gone"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                >
+            <EditText
+                android:id="@+id/tvChestInput"
+                android:background="#FFFFFF"
+                android:layout_width="50dp"
+                android:textColor="#000000"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_marginEnd="10dp"
+                android:inputType="number"
+                android:paddingHorizontal="12dp"
+                android:hint= "Podaj kod..."
+                android:textSize="16sp"
+                android:textColorHint="#000000"
+                />
+            <Button
+                android:id="@+id/btnConfirm"
+                android:layout_width="46dp"
+                android:layout_height="46dp"
+                android:alpha="0.65"
+                android:padding="4dp"
+                android:text="OK"
+                android:textSize="11sp"
+                android:visibility="visible"
+            />
+        </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+
+</FrameLayout>
